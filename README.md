@@ -5,7 +5,7 @@
 ## Prerequisites
 
 - A BrowserStack account (sign up for a free trial [here](https://www.browserstack.com/users/sign_up))
-- Ruby 2.7 or later and Bundler
+- Ruby 3.2 or later and Bundler
 
 ## Setup
 
